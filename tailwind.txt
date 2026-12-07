@@ -1,0 +1,47 @@
+1. Spacing (Padding & Margin)
+Tailwind uses a multiplier scale where 1 unit = `0.25rem` (`4px`).
+- Padding: `p-4` (all sides = 16px), `px-4` (left & right), `py-2` (top & bottom), `pt-4` (top), `pb-4` (bottom), `pl-4` (left), `pr-4` (right).
+- Margin: `m-4` (all sides), `mx-auto` (centers a block element horizontally), `mt-6` (top), `mb-4` (bottom).
+- Gap (for Flex/Grid): `gap-4` (adds 16px space between items).
+
+2. Flexbox & Grid (Layouts)
+- Flexbox:
+  - `flex` — turns an element into a flex container.
+  - `flex-col` — stacks items vertically (default is row).
+  - `justify-center` / `justify-between` — aligns items horizontally (main axis).
+  - `items-center` — aligns items vertically (cross axis).
+  - Exam Pro-Tip: `flex items-center justify-center min-h-screen` centers anything right in the middle of the page.
+- Grid:
+  - `grid grid-cols-3 gap-4` — creates a 3-column grid with equal spacing.
+  - `col-span-2` — makes a grid item span across 2 columns.
+
+
+4. Typography (Text & Fonts)
+- Size: `text-xs`, `text-sm`, `text-base` (16px), `text-lg`, `text-xl`, `text-2xl`, `text-4xl`.
+- Weight: `font-normal`, `font-medium`, `font-semibold`, `font-bold`.
+- Alignment: `text-left`, `text-center`, `text-right`.
+
+5. Colors (Background, Text & Borders)
+Format is `{property}-{color}-{shade}` (shades go from `50` lightest to `950` darkest):
+- Background: `bg-blue-600`, `bg-gray-100`, `bg-white`.
+- Text: `text-gray-800`, `text-white`, `text-red-500`.
+- Border: `border` (adds 1px border), `border-gray-300`, `border-2`.
+
+6. Sizing (Width & Height)
+- Fixed/Scale: `w-64` (256px), `h-12` (48px).
+- Percentage/Viewport: `w-full` (`100%`), `w-1/2` (`50%`), `max-w-md` (caps width on large screens), `h-screen` (`100vh`), `min-h-screen`.
+
+7. Borders, Shadows & Effects
+- Rounded Corners: `rounded` (4px), `rounded-lg` (8px), `rounded-xl` (12px), `rounded-full` (makes pills or circles).
+- Shadows: `shadow-sm`, `shadow-md`, `shadow-lg`.
+
+8. Hover & Focus States
+Prefix any utility class with the state name:
+- Hover: `bg-blue-600 hover:bg-blue-700`
+- Focus (great for inputs): `focus:outline-none focus:ring-2 focus:ring-blue-500`
+
+9. Arbitrary Values (Exam Lifesaver)
+If you forget a specific Tailwind class name or need an exact pixel/hex value during the exam, wrap it in square brackets `[]`:
+- `w-[350px]` (exact width)
+- `bg-[#1da1f2]` (exact hex color)
+- `mt-[13px]` (exact margin)
