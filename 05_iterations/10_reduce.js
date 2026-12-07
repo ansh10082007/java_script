@@ -31,8 +31,8 @@ const shoppingCart = [
     }
 ]
 
-const priceToPay=shoppingCart.reduce((acc,item) => {
-    return acc + item.price
+const priceToPay=shoppingCart.reduce((accumulator,item) => {
+    return accumulator + item.price
 },0)
 
 console.log(priceToPay)
